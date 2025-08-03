@@ -1,0 +1,32 @@
+
+---
+
+## ✅ `.gitignore`
+
+```gitignore
+# Byte-compiled / cache files
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+
+# VS Code settings (optional)
+.vscode/
+
+# MySQL Workbench temp files (if any)
+*.sql~ 
